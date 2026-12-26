@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:shortcutId="quick_glucose"
+        android:shortcutLongLabel="@string/shortcut_glucose_long"
+        android:shortcutShortLabel="@string/shortcut_glucose_short">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="ir.example.diabetesnative.MainActivity"
+            android:targetPackage="ir.example.diabetesnative">
+            <extra android:name="route" android:value="glucose" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:shortcutId="quick_food"
+        android:shortcutLongLabel="@string/shortcut_food_long"
+        android:shortcutShortLabel="@string/shortcut_food_short">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="ir.example.diabetesnative.MainActivity"
+            android:targetPackage="ir.example.diabetesnative">
+            <extra android:name="route" android:value="food" />
+        </intent>
+    </shortcut>
+    <shortcut
+        android:enabled="true"
+        android:icon="@drawable/ic_launcher_foreground"
+        android:shortcutId="quick_hypo"
+        android:shortcutLongLabel="@string/shortcut_hypo_long"
+        android:shortcutShortLabel="@string/shortcut_hypo_short">
+        <intent
+            android:action="android.intent.action.VIEW"
+            android:targetClass="ir.example.diabetesnative.MainActivity"
+            android:targetPackage="ir.example.diabetesnative">
+            <extra android:name="route" android:value="hypo" />
+        </intent>
+    </shortcut>
+</shortcuts>

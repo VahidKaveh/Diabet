@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">دیابت کودک</string>
+    <string name="widget_name">خلاصه قند و آلارم</string>
+    <string name="widget_description">نمایش آخرین قند، چک بعدی و آلارم بعدی به تاریخ شمسی</string>
+
+    <string name="shortcut_glucose_short">ثبت قند</string>
+    <string name="shortcut_glucose_long">ثبت سریع قند خون</string>
+    <string name="shortcut_food_short">غذا و انسولین</string>
+    <string name="shortcut_food_long">شروع ثبت غذا و محاسبه دوز</string>
+    <string name="shortcut_hypo_short">افت قند</string>
+    <string name="shortcut_hypo_long">راهنمای فوری افت قند</string>
+
+    <string name="channel_hypo_name">افت قند و هشدار حیاتی</string>
+    <string name="channel_hypo_desc">هشدار فوری افت قند و تست دوباره ۱۵ دقیقه‌ای</string>
+    <string name="channel_ketone_name">هشدار کتون و روز بیماری</string>
+    <string name="channel_ketone_desc">یادآوری تست کتون و پیگیری روز بیماری</string>
+    <string name="channel_check_name">یادآوری تست قند و انسولین</string>
+    <string name="channel_check_desc">آلارم‌های ناشتا، قبل غذا، دو ساعت بعد غذا، دیررس، قبل خواب و پایه</string>
+    <string name="channel_night_name">چک شب (طبق برنامه پزشک)</string>
+    <string name="channel_night_desc">یادآوری تست قند نیمه‌شب فقط در صورت فعال‌بودن برنامه پزشک</string>
+    <string name="channel_sync_name">همگام‌سازی و پشتیبان</string>
+    <string name="channel_sync_desc">وضعیت آرام همگام‌سازی در پس‌زمینه</string>
+</resources>
