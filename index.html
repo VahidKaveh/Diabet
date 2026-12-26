@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content" />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#0b6e63" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="مدیریت دیابت کودک" />
+    <title>مدیریت دیابت کودک</title>
+    <meta name="description" content="اپ جامع فارسی مدیریت دیابت نوع ۱ کودک: ثبت قند، محاسبه دوز انسولین با بانک غذای ایرانی، راهنمای افت قند و کتون، یادآورها و گزارش‌های نموداری." />
+    <meta property="og:title" content="مدیریت دیابت کودک" />
+    <meta property="og:description" content="اپ جامع فارسی مدیریت دیابت نوع ۱ کودک: ثبت قند، محاسبه دوز انسولین با بانک غذای ایرانی، راهنمای افت قند و کتون، یادآورها و گزارش‌های نموداری." />
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🩸</text></svg>" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+    <script>
+      window.__diabetesBootOk = false;
+      window.__diabetesBootError = function (msg) {
+        var panel = document.getElementById("boot-error");
+        var loading = document.getElementById("boot-loading");
+        if (loading) loading.style.display = "none";
+        if (panel) {
+          panel.style.display = "block";
+          var detail = document.getElementById("boot-error-detail");
+          if (detail && msg) detail.textContent = String(msg).slice(0, 300);
+        }
+      };
+      window.addEventListener("error", function (e) {
+        if (!window.__diabetesBootOk) {
+          window.__diabetesBootError(e.message || "خطای بارگذاری برنامه");
+        }
+      });
+      window.addEventListener("unhandledrejection", function (e) {
+        if (!window.__diabetesBootOk) {
+          window.__diabetesBootError(
+            (e.reason && e.reason.message) || "خطای بارگذاری برنامه");
+        }
+      });
+      window.setTimeout(function () {
+        if (!window.__diabetesBootOk) {
+          window.__diabetesBootError(
+            "برنامه در چند ثانیه باز نشد. حافظه مرورگر را بررسی کن و دوباره تلاش کن.");
+        }
+      }, 12000);
+    </script>
+  </head>
+  <body style="margin:0;background:#f4f8f6;color:#17211e;font-family:'Vazirmatn',Tahoma,system-ui,sans-serif">
+    <div data-generated-space-root="" id="root">
+      <div id="boot-shell" style="min-height:100dvh;background:#f4f8f6;color:#17211e;display:flex;align-items:center;justify-content:center;padding:24px;box-sizing:border-box">
+        <div style="max-width:420px;width:100%;text-align:center">
+          <div id="boot-loading">
+            <p style="font-size:24px;font-weight:bold;margin:0 0 12px;color:#0b6e63">مدیریت دیابت کودک</p>
+            <p style="font-size:18px;margin:0">در حال باز شدن…</p>
+            <noscript><p style="font-size:17px;line-height:1.9">جاوااسکریپت این گوشی یا مرورگر خاموش است و برنامه بدون آن باز نمی‌شود.</p></noscript>
+          </div>
+          <div id="boot-error" style="display:none;background:#ffffff;border:2px solid #b91c1c;border-radius:18px;padding:20px;text-align:right">
+            <p style="font-size:22px;font-weight:bold;margin:0 0 10px;color:#b91c1c">برنامه باز نشد</p>
+            <p style="font-size:17px;line-height:1.9;margin:0 0 8px">
+              دفتر و ثبت‌های روی این دستگاه پاک نشده‌اند. دکمه تلاش دوباره را بزنید.
+            </p>
+            <p id="boot-error-detail" dir="ltr" style="font-size:13px;color:#42544a;word-break:break-word;margin:0 0 14px"></p>
+            <button type="button" onclick="window.location.reload()"
+              style="display:block;width:100%;min-height:56px;font-size:19px;font-weight:bold;background:#0b6e63;color:#ffffff;border:0;border-radius:14px;margin:0 0 10px;cursor:pointer">
+              دوباره تلاش کن
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+    <script src="/client/src/main.tsx" type="module"></script>
+  </body>
+</html>

@@ -1,11 +1,9 @@
-<div align="center">
+# Pediatric Diabetes App
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Persian RTL mobile-first app for families of children with type 1 diabetes: glucose, food and insulin logging, Iranian food bank with household measures, smart alarms, reports and optional family sync server.
 
-  <h1>Built with AI Studio</h2>
+Version 1.8.20 (test candidate, not a final medical product).
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+> This software does not replace the treating physician. Insulin settings must be prescribed and confirmed by the child's doctor. No personal or medical data is included in this repository; the sync endpoint is a placeholder (`sync.example.com`) and each family must run/configure its own server.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+See `README-SOURCE-fa.md` and `docs/` for build and protocol notes. Binary assets (icons/fonts) are not included in this snapshot.
